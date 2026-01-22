@@ -41,3 +41,14 @@ CREATE TABLE IF NOT EXISTS empenhos (
 ) ENGINE=InnoDB
   DEFAULT CHARSET=utf8mb4
   COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS despesas_liquidadas (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  ano SMALLINT NOT NULL,
+  mes TINYINT NOT NULL,
+  empenho INT NOT NULL,
+  valor_liquidado DECIMAL(15,2) NOT NULL,
+  UNIQUE KEY uniq_mes_empenho (ano, mes, empenho)
+) ENGINE=InnoDB
+  DEFAULT CHARSET=utf8mb4
+  COLLATE=utf8mb4_unicode_ci;
