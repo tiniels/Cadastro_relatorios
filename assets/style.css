@@ -83,4 +83,7 @@ hr{border:none;border-top:1px solid var(--border);margin:14px 0}
 table{width:100%;border-collapse:collapse;background:rgba(0,0,0,0.15)}
 th,td{padding:10px;border-bottom:1px solid var(--border);text-align:left;font-size:13px;vertical-align:top}
 th{color:var(--muted);font-weight:700;white-space:nowrap}
+.right{text-align:right}
+.error{border-color:rgba(239,68,68,0.6)}
+.warn{border-color:rgba(245,158,11,0.6)}
 .badge{display:inline-block;padding:4px 8px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,0.02);font-size:12px}
