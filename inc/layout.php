@@ -24,6 +24,9 @@ function render_header(string $title): void {
           <a href="index.php">Buscar</a>
           <a href="empenho.php?novo=1">Cadastrar</a>
           <a href="lista.php">Lista</a>
+          <a href="relatorio_entradas.php">Relatório de Entradas</a>
+          <a href="valores_liquidados.php">Valores Liquidados</a>
+          <a href="fechamento_anual.php">Fechamento Anual</a>
         </div>
       </div>
 
